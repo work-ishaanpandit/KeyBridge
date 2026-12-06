@@ -1,0 +1,17 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Local OS / IDE artifacts
+.DS_Store
+Thumbs.db
+*.log
